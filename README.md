@@ -174,13 +174,6 @@ tests/          pytest suite (runs in CI on every push)
 examples/       sample_product_page.html (fictional store)
 ```
 
-## Next steps
-
-- [ ] Fine-tune a small transformer (DistilBERT) and run it through the same shortcut and challenge tests.
-- [ ] Browser extension that highlights flagged text on live pages.
-- [ ] Add screenshot input: OCR + layout features to catch visual patterns.
-- [ ] Grow the challenge set with copy from current apps; get a second annotator and report agreement.
-
 ## Credits
 
 - Dataset: Yada, Feng, Matsumoto, Fukushima, Kido & Yamana, *Dark patterns in e-commerce: a dataset and its
