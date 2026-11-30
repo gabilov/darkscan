@@ -47,7 +47,7 @@ def results_table(texts: list[str], model: DarkScanModel, only_flagged: bool) ->
 model = get_model()
 st.title("darkscan")
 st.caption(
-    "Flags manipulative UX copy — fake urgency, scarcity, social proof, confirmshaming — "
+    "Flags manipulative UX copy (fake urgency, scarcity, social proof, confirmshaming) "
     "in e-commerce interfaces. Trained on Yada et al. (2022). Scores are model estimates, not verdicts."
 )
 

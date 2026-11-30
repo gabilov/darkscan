@@ -134,7 +134,7 @@ def category_experiment(df: pd.DataFrame, fig_dir: Path) -> dict:
         normalize="true",
         values_format=".2f",
     )
-    ax.set_title("Dark pattern type — grouped CV (row-normalized)")
+    ax.set_title("Pattern type, grouped CV (row-normalized)")
     fig.tight_layout()
     fig.savefig(fig_dir / "category_confusion.png", dpi=160)
     plt.close(fig)
@@ -194,7 +194,7 @@ def pr_curve_figure(df: pd.DataFrame, oofs: dict, fig_dir: Path) -> None:
     ax.set_xlabel("Recall")
     ax.set_ylabel("Precision")
     ax.set_ylim(0.4, 1.01)
-    ax.set_title("Dark pattern detection — out-of-fold, grouped by page")
+    ax.set_title("Detection, out-of-fold, grouped by page")
     ax.legend(fontsize=7.5, loc="lower left")
     ax.grid(alpha=0.3)
     fig.tight_layout()
