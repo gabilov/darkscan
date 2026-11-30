@@ -119,7 +119,7 @@ What the model gets wrong, and why:
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/darkscan.git
+git clone https://github.com/gabilov/darkscan.git
 cd darkscan
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[app,dev]"
